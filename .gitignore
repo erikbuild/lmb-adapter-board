@@ -1,0 +1,15 @@
+# KiCad per-user and generated files
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+*.lck
+~*
+_autosave-*
+
+# Fabrication output
+/fab/
+/production/
+
+__pycache__/
+.DS_Store

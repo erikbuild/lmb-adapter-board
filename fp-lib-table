@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "LMBWireAdapter")(type "KiCad")(uri "${KIPRJMOD}/LMBWireAdapter.pretty")(options "")(descr "Footprints from the original Fusion design"))
+)
