@@ -4,6 +4,8 @@
 
 A small adapter for extending Light My Bricks wiring. Solder a longer 5 V supply wire to the `+5VDC` and `GND` pads, and plug the lights into J1 (JST SM02B-SURS-TF). The two larger holes are strain relief for the wires.
 
+The notch in the middle of each long edge is for heatshrink. Slide a tube over the soldered wire joints, and it "bites" into the notches as it shrinks.
+
 Q1 is reverse voltage protection: if the wires are soldered on backwards, the lights get no power. It only works when power enters at the wire pads and leaves through J1.
 
 J1 is rated for 500 mA, which limits the whole board.
