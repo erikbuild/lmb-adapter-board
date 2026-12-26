@@ -19,10 +19,10 @@ J1 is rated for 500 mA, which limits the whole board.
 
 ## Ordering assembled boards from JLCPCB
 
-| Part | LCSC number |
-|---|---|
-| J1, JST SM02B-SURS-TF | C566239 |
-| Q1, AO3401A | C15127 |
+| Part | LCSC number | Datasheet |
+|---|---|---|
+| J1, JST SM02B-SURS-TF | C566239 | [datasheet](https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf) |
+| Q1, AOS AO3401A | C15127 | [datasheet](http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf) |
 
 The board is 15.0 × 10.2 mm. JLCPCB's smallest single board for economic assembly is 10 × 10 mm, so do not make it shorter.
 

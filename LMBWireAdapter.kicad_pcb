@@ -8,6 +8,9 @@
 	)
 	(paper "A4")
 	(title_block
+		(title "LMBWireAdapter")
+		(date "2026-12-22")
+		(rev "v2026.12.22")
 		(comment 1 "Copyright Erik Reynolds 2025-2026. Licensed under CERN-OHL-W v2.")
 		(comment 2 "Source location: https://github.com/erikbuild/lmb-adapter-board")
 		(comment 3 "Distributed without any express or implied warranty. See LICENSE.")
@@ -122,7 +125,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)

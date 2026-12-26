@@ -940,7 +940,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf"
 			(at 162.56 101.6 0)
 			(hide yes)
 			(show_name no)
