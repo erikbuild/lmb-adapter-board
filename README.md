@@ -1,6 +1,12 @@
-# LMBWireAdapter
+# LMB Wire Adapter
 
-![3D render of the board: two strain-relief holes and the +5VDC and GND wire pads on the left, MOSFET Q1 in the middle, connector J1 on the right](images/board.png)
+[![OSHWA certified, US002897](https://img.shields.io/badge/OSHWA%20certified-US002897-16855B)](https://certification.oshwa.org/us002897.html)
+[![Licence, CERN-OHL-W v2](https://img.shields.io/badge/licence-CERN--OHL--W%20v2-6F42C1)](LICENSE)
+[![KiCad 10](https://img.shields.io/badge/KiCad-10-314CB0?logo=kicad&logoColor=white)](#files)
+
+| Front | Back |
+|---|---|
+| ![Front of the adapter with two strain-relief holes and the +5VDC and GND wire pads on the left, MOSFET Q1 in the middle and connector J1 on the right](images/board.png) | ![Back of the adapter with the OSHWA certification mark US002897 above the LMB Wire Extension label and revision v2026.12.22](images/back.png) |
 
 A small adapter for extending Light My Bricks wiring. Solder a longer 5 V supply wire to the `+5VDC` and `GND` pads, and plug the lights into J1 (JST SM02B-SURS-TF). The two larger holes are strain relief for the wires.
 
@@ -10,12 +16,14 @@ Q1 is reverse voltage protection: if the wires are soldered on backwards, the li
 
 J1 is rated for 500 mA, which limits the whole board.
 
+## Files
+
 | Path | Contents |
 |---|---|
 | `LMBWireAdapter.kicad_pro` | The project. Open this in KiCad 10. |
-| `LMBWireAdapter.pretty/` | Footprints for J1, the wire pads and the strain-relief holes |
+| `LMBWireAdapter.pretty/` | Footprints for J1, the wire pads, the strain-relief holes and [OSHWA's silkscreen mark](https://github.com/oshwa/certification-mark/tree/master/eda/kicad) |
 | `LMBWireAdapter.3dshapes/` | 3D model of J1, a simplified shape drawn for this project |
-| `images/` | The render above |
+| `images/` | Board renders and the OSHWA certification mark |
 
 ## Ordering assembled boards from JLCPCB
 
@@ -28,11 +36,18 @@ The board is 15.0 × 10.2 mm. JLCPCB's smallest single board for economic assemb
 
 The numbers are in the `LCSC` field of each symbol, where the Fabrication Toolkit plugin finds them. Keep the plugin's automatic translation option on, or Q1 is exported rotated by 180°. The plugin has no rotation rule for J1's footprint, so check its direction in JLCPCB's placement preview.
 
-## Updating the render
+## Updating the renders
 
 ```bash
 /Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli pcb render --quality user --perspective --rotate "'-20,0,-12'" --width 1600 --height 1100 --output images/board.png LMBWireAdapter.kicad_pcb
+/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli pcb render --quality user --perspective --side bottom --rotate "'-20,0,78'" --zoom 0.75 --width 1060 --height 1100 --output images/back.png LMBWireAdapter.kicad_pcb
 ```
+
+## Certification
+
+<a href="https://certification.oshwa.org/us002897.html"><img align="right" width="180" src="images/oshwa-US002897.svg" alt="Certified open source hardware, US002897"></a>
+
+The Open Source Hardware Association (OSHWA) certified revision 2026.12.22 as open source hardware on 28 December 2026. The [mark](https://certification.oshwa.org/mark-usage.html) on the back shows the adapter's certification ID, [US002897](https://certification.oshwa.org/us002897.html).
 
 ## Licence
 
